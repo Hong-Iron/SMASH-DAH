@@ -1,0 +1,49 @@
+{
+  "code": "DAH",
+  "title": "SMASH DAH",
+  "school": "동아보건대",
+  "fullName": "동아보건대학교",
+  "campusName": "동아보건대학교",
+  "tagline": "동아보건대를 부셔 (시험기간 스트레스 해소)",
+  "description": "동아보건대학교를 3D로 부수고 지구 중심까지 파 내려가는 스트레스 해소 게임",
+  "ogAlt": "폭탄이 터지며 무너지는 동아보건대학교 3D 화면과 SMASH DAH 제목",
+  "url": "https://smash-univ.app/SMASH-DAH/",
+  "antipode": "우루과이 앞바다(남대서양)",
+  "osm": {
+    "type": "way",
+    "id": 477879779
+  },
+  "styles": {},
+  "supportKakao": "https://qr.kakaopay.com/FKcOJKyOy1f405462",
+  "supportToss": "supertoss://send?amount=1000&bank=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC&accountNo=100123297463&origin=qr",
+  "hub": "https://smash-univ.app/",
+  "kakaoKey": "ff20552a5a51bc1fe0e0ecdecd217f35",
+  "goatcounter": "https://sassafras.goatcounter.com/count",
+  "supabaseUrl": "https://smash-rank.smash-rank.workers.dev",
+  "supabaseKey": "sb_publishable_9RcuLHwCWIpdzjqDvXMtIA_kicFhQ8g",
+  "exclude": [
+    {
+      "id": "way/477879780",
+      "n": "소망관",
+      "why": "항공사진에 없음 — 항공사진에 빈터"
+    },
+    {
+      "id": "way/477879781",
+      "n": "소극장",
+      "why": "항공사진에 없음 — 항공사진에 빈터"
+    },
+    {
+      "id": "way/477882560",
+      "n": "",
+      "why": "항공사진에 없음 — 숲·코트 가장자리, 건물 없음"
+    },
+    {
+      "at": [
+        34.7301513,
+        126.5664741
+      ],
+      "n": "",
+      "why": "항공사진에 없음 — 숲·코트 가장자리, 건물 없음"
+    }
+  ]
+}
